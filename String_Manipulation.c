@@ -12,7 +12,7 @@ void Remove_Blanks_At_The_End( char *line ) {
 		else if ( line[k] == '\0' ) {
 			newline_flag = 0;
 			break;
-		}	
+		} //수정 for push
 	}
 	// 전체 문장에 대하여 line[i]가 space가 아니라면 break,
 	for ( i = k-1; i >= 0; i-- ) {
